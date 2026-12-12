@@ -39,3 +39,23 @@ https://github.com/phundesanjana27-jpg/aws-server-monitor
 
 ## Author
 Sanjana Phunde
+
+## CI/CD Pipeline Status
+
+- GitHub Actions workflow configured.
+- Automatic execution on pushes to the main branch.
+- Docker image build tested successfully.
+- Two successful workflow runs completed.
+
+## Current Deployment Status
+
+Docker build pipeline: Successful.
+
+AWS EC2 deployment: Pending.
+
+## Future Improvements
+
+- AWS EC2 automated deployment
+- Application health checks
+- Deployment verification
+
