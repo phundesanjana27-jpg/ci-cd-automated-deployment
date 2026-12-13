@@ -1,61 +1,80 @@
 # CI/CD Automated Deployment Pipeline
 
 ## Overview
-An automated deployment pipeline using GitHub Actions, Docker, AWS EC2, and Linux to deploy a Python Flask application.
+
+A CI pipeline that automates Docker image building for a Python Flask application using GitHub Actions.
+
+The project demonstrates containerization, workflow automation, and CI/CD fundamentals.
 
 ## Features
-- Automated deployment triggered by GitHub push events
-- GitHub Actions workflow automation
-- Docker image building
-- AWS EC2 server deployment
-- SSH-based remote server access
-- Secure configuration using GitHub Secrets
+
+- Automated workflow triggered by GitHub push events.
+- GitHub Actions workflow integration.
+- Automated Docker image building.
+- Python Flask application containerization.
+- Linux-based GitHub Actions runner.
+- Pull request workflow execution.
 
 ## Technologies Used
+
 - Git and GitHub
 - GitHub Actions
 - Docker
-- AWS EC2
-- Linux (Ubuntu)
-- Python
+- Python 3.11
 - Flask
+- psutil
+- Linux (Ubuntu)
 
-## Deployment Workflow
+## CI Pipeline Workflow
+
 1. Developer pushes code to the GitHub main branch.
-2. GitHub Actions triggers the deployment workflow.
-3. The workflow connects to AWS EC2 using SSH.
-4. Latest application code is pulled from GitHub.
-5. Docker builds the application image.
-6. The application is deployed on the EC2 server.
+2. GitHub Actions automatically triggers the workflow.
+3. The workflow checks out the repository.
+4. Docker builds the application image.
+5. GitHub Actions reports whether the build succeeds or fails.
 
-## AWS Configuration
-The deployment workflow uses these GitHub Secrets:
+## Application Details
 
-- EC2_HOST – EC2 public IP address
-- EC2_KEY – SSH private key
+The Flask application displays basic server resource information:
 
-## Related Project
-https://github.com/phundesanjana27-jpg/aws-server-monitor
+- CPU utilization
+- RAM utilization
 
-## Author
-Sanjana Phunde
+The application runs on port 5000 inside the Docker container.
 
-## CI/CD Pipeline Status
+## CI Pipeline Status
 
 - GitHub Actions workflow configured.
 - Automatic execution on pushes to the main branch.
+- Pull request trigger configured.
 - Docker image build tested successfully.
-- Two successful workflow runs completed.
+- Three successful workflow runs completed.
 
-## Current Deployment Status
+## Current Project Status
 
-Docker build pipeline: Successful.
+**Completed:**
+- Flask application development.
+- Dockerfile configuration.
+- GitHub Actions CI workflow.
+- Successful Docker image builds.
 
-AWS EC2 deployment: Pending.
+**Pending:**
+- AWS EC2 automated deployment.
+- SSH-based deployment integration.
+- Application health checks.
+- Deployment verification.
 
 ## Future Improvements
 
-- AWS EC2 automated deployment
-- Application health checks
-- Deployment verification
+- Implement automated deployment to AWS EC2.
+- Add application health checks.
+- Integrate deployment verification.
+- Improve monitoring and logging.
 
+## Related Project
+
+[Cloud Monitoring & Infrastructure Management System](https://github.com/phundesanjana27-jpg/aws-server-monitor)
+
+## Author
+
+Sanjana Phunde
